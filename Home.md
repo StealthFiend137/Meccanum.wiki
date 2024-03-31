@@ -3,8 +3,8 @@ Welcome to the Meccanum wiki!
 
 | Usage | Type | GPIO | Pin | | Pin | GPIO | Type | Usage |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| | | | 1 | | 40 | N/A | VBUS | _Not Connected_ |
-| | | | 2 | | 39 | N/A | VSYS | Connected to 5v external power supply |
+| _Reserved for serial comms_ | UART TX | GP0 | 1 | | 40 | N/A | VBUS | _Not Connected_ |
+| _Reserved for serial comms_ | UART RX  | GP1 | 2 | | 39 | N/A | VSYS | Connected to 5v external power supply |
 | __Ground__ | GND | N/A | 3 | | 38 | N/A | GND | __Ground__ |
 | Common data pin to slave I2C ports | I2C1 SDA | GP2 | 4 | | 37 | N/A | 3V3_EN | _Not Connected_ |
 | Slave I2C clock pin to Motor 0 (front right) | I2C1 SCL | GP3 | 5 | | 36 | N/A | 3V3(OUT) | Provides 3.3v rail for angle sensors and motor drivers |
