@@ -86,6 +86,34 @@
   <td>R/W</td>
   <td colspan="8">DUTY1(7:0)</td>
 </tr>
+
+
+
+
+
+
+<tr>
+  <td colspan="11"><em>Battery Status Registers</em></td>
+</tr>
+<tr>
+  <td>0x??</td>
+  <td>CELL0</td>
+  <td>R</td>
+  <td colspan="8">CELL0(7:0)</td>
+</tr>
+<tr>
+  <td>0x??</td>
+  <td>CELL1</td>
+  <td>R</td>
+  <td colspan="8">CELL1(7:0)</td>
+</tr>
+<tr>
+  <td>0x??</td>
+  <td>CELL2</td>
+  <td>R</td>
+  <td colspan="8">CELL2(7:0)</td>
+</tr>
+
 <tr>
   <td></td>
   <td></td>
