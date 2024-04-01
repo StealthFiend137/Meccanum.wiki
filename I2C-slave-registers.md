@@ -116,12 +116,12 @@
   <td>R/W</td>
   <td>SIDE</td>
   <td>DIPPED</td>
-  <td>FULLBEAM</td>
+  <td>FULL</td>
   <td>REAR</td>
   <td>BRAKE</td>
-  <td>LEFTIND</td>
-  <td>RIGHTIND</td>
-  <td>REVERSE</td>
+  <td>LEFT</td>
+  <td>RIGHT</td>
+  <td>REV</td>
 </tr>
 <tr>
   <td>0x??</td>
