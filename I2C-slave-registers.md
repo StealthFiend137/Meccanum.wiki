@@ -66,53 +66,25 @@
   <td>0x??</td>
   <td>FREQ0</td>
   <td>R/W</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td colspan="8">FREQ0(7:0)</td>
 </tr>
 <tr>
   <td>0x??</td>
   <td>DUTY0</td>
   <td>R/W</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td colspan="8">DUTY0(7:0)</td>
 </tr>
 <tr>
   <td>0x??</td>
   <td>FREQ1</td>
   <td>R/W</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td colspan="8">FREQ1(7:0)</td>
 </tr>
 <tr>
   <td>0x??</td>
   <td>DUTY1</td>
   <td>R/W</td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
-  <td></td>
+  <td colspan="8">DUTY1(7:0)</td>
 </tr>
 <tr>
   <td></td>
