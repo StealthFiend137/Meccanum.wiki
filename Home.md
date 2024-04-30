@@ -18,7 +18,7 @@ Welcome to the Meccanum wiki!
 | __Ground__ | GND | N/A | 13 | &#124; | 28 | N/A | GND | __Ground__ |
 | Motor 1 Direction | GPIO | GP10 | 14 | &#124; | 27 | GP21 | PWM_B(2)| Horn Channel 0 |
 | Master I2C clock pin to Motor 2 (rear left) | I2C1 SCL | GP11 | 15 | &#124; | 26 | GP20 | N/A| _Not connected_ |
-| Motor 2 Direction | GPIO | GP12 | 16 | &#124; | 25 | GP19 | I2C1 SCL | _Reserved for additional I2C slave channel_ |
+| Motor 2 Direction | GPIO | GP12 | 16 | &#124; | 25 | GP19 | I2C1 SCL | _Reserved for additional I2C master channel_ |
 | Motor 3 Direction | GPIO | GP13 | 17 | &#124; | 24 | GP18 | GPIO | Neopixel Data |
 | __Ground__ | GND | N/A | 18 | &#124; | 23 | N/A | GND | __Ground__ |
 | _Not connected_ | N/A | GP14 | 19 | &#124; | 22 | GP17 | I2C0 SCL | Slave I2C Clock |
