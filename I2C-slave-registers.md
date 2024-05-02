@@ -14,7 +14,7 @@
   <td><strong>Bit 0</strong></td>
 </tr>
 <tr>
-  <td colspan="11"><em>Battery Status Registers</em></td>
+  <td colspan="11"><em>Telementry Registers</em></td>
 </tr>
 <tr>
   <td>0x00</td>
