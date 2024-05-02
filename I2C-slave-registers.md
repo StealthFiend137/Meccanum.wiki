@@ -71,7 +71,7 @@
   <td>0x09</td>
   <td>MOVETIME</td>
   <td>R/W</td>
-  <td colspan="8">MOVETIME(7:0)</td>
+  <td colspan="8">MOVET(7:0)</td>
 </tr>
 <tr>
   <td colspan="11"><em>Sound Registers</em></td>
