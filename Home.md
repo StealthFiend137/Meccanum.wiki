@@ -6,7 +6,7 @@ Welcome to the Meccanum wiki!
 | _Reserved for serial comms_ | UART TX | GP0 | 1 | &#124; | 40 | N/A | VBUS | _Not Connected_ |
 | _Reserved for serial comms_ | UART RX  | GP1 | 2 | &#124; | 39 | N/A | VSYS | Connected to 5v external power supply |
 | __Ground__ | GND | N/A | 3 | &#124; | 38 | N/A | GND | __Ground__ |
-| Common data pin to slave I2C ports | I2C1 SDA | GP2 | 4 | &#124; | 37 | N/A | 3V3_EN | _Not Connected_ |
+| Common data pin to master I2C ports | I2C1 SDA | GP2 | 4 | &#124; | 37 | N/A | 3V3_EN | _Not Connected_ |
 | Master I2C clock pin to Motor 0 (front right) | I2C1 SCL | GP3 | 5 | &#124; | 36 | N/A | 3V3(OUT) | Provides 3.3v rail for angle sensors and motor drivers |
 | PWM Motor 0 | PWM_A(2) | GP4 | 6 | &#124; | 35 | N/A | ADC_VREF | _Reserved for battery monitor_ |
 | PWM Motor 1 | PWM_B(2) | GP5 | 7 | &#124; | 34 | N/A | ADC2 | _Reserved for battery monitor_ |
