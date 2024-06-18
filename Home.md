@@ -11,15 +11,15 @@ Welcome to the Meccanum wiki!
 | PWM Motor 0 | PWM_A(2) | GP4 | 6 | &#124; | 35 | N/A | ADC_VREF | _Reserved for battery monitor_ |
 | PWM Motor 1 | PWM_B(2) | GP5 | 7 | &#124; | 34 | N/A | ADC2 | _Reserved for battery monitor_ |
 | __Ground__ | GND | N/A | 8 | &#124; | 33 | N/A | AGND | __Ground__ / _Reserved for battery monitor_ |
-|  | GPIO | GP6 | 9 | &#124; | 32 | N/A | ADC1 | _Reserved for battery monitor_ |
+| _Not connected_ | N/A | GP6 | 9 | &#124; | 32 | N/A | ADC1 | _Reserved for battery monitor_ |
 | Master I2C clock pin to Motor 0 (front left) | I2C1 SCL | GP7 | 10 | &#124; | 31 | N/A | ADC0 | _Reserved for battery monitor_ |
 | Horn 0 | PWM_A(4) | GP8 | 11 | &#124; | 30 | N/A | RUN | _Not Connected_ |
 | Horn 1 | PWM_B(4) | GP9 | 12 | &#124; | 29 | GP22 | N/A | _Not connected_ |
 | __Ground__ | GND | N/A | 13 | &#124; | 28 | N/A | GND | __Ground__ |
-|  | GPIO | GP10 | 14 | &#124; | 27 | GP21 | PWM_B(2)| PWM Motor 3 |
+| _Not connected_ | N/A | GP10 | 14 | &#124; | 27 | GP21 | PWM_B(2)| PWM Motor 3 |
 | Master I2C clock pin to Motor 1 (front right) | I2C1 SCL | GP11 | 15 | &#124; | 26 | GP20 | PWM_B(2) | PWM Motor 2 |
-|  | GPIO | GP12 | 16 | &#124; | 25 | GP19 | I2C1 SCL | Master I2C clock pin to Motor 3 (rear right) |
-|  | GPIO | GP13 | 17 | &#124; | 24 | GP18 | N/A | _Not Connected_ |
+| _Not connected_ | N/A | GP12 | 16 | &#124; | 25 | GP19 | I2C1 SCL | Master I2C clock pin to Motor 3 (rear right) |
+| _Not connected_ | N/A | GP13 | 17 | &#124; | 24 | GP18 | N/A | _Not Connected_ |
 | __Ground__ | GND | N/A | 18 | &#124; | 23 | N/A | GND | __Ground__ |
 | _Not connected_ | N/A | GP14 | 19 | &#124; | 22 | GP17 | I2C0 SCL | Slave I2C Clock |
 | Master I2C clock pin to Motor 2 (rear left) | I2C1 SCL | GP15 | 20 | &#124; | 21 | GP16 | I2C0 SDA | Slave I2C Data |
